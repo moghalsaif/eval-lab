@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gapcheck</title><link rel="stylesheet" href="style.css"></head>
+<body>
+
+<header><div class="logo">GapCheck</div><p>Is model A really better than model B?</p></header>
+<div class="versus" id="versus"><div class="slot a"><span>A</span><b id="an">–</b><em id="as"></em></div><div class="vs">vs</div><div class="slot b"><span>B</span><b id="bn">–</b><em id="bs"></em></div><button class="cta" id="cmp">Test the gap</button></div>
+<div id="verdict"></div>
+<main><section><div class="head"><h2>Leaderboard · 150 questions, graded by people</h2><div id="pick">Clicking sets <button data-s="a" class="on">A</button><button data-s="b">B</button></div></div><div id="board"></div></section>
+<section class="grader"><h2>Try the automatic grader</h2><p>It passes an answer only when the number matches. On 832 real answers it agreed with people 83.8% of the time, so never use it alone.</p>
+<label>Reference answer<input id="gold" value="$1,577.00"></label><label>Model answer<input id="ans" value="about 1,577 million"></label><button class="cta" id="grade">Grade it</button><div id="g"></div></section></main>
+<script src="app.js"></script></body></html>
